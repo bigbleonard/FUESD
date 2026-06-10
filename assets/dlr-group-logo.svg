@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="70" viewBox="0 0 360 70" role="img" aria-labelledby="title desc">
+  <title id="title">DLR Group</title>
+  <desc id="desc">Compact DLR Group wordmark for dashboard header.</desc>
+  <rect width="360" height="70" fill="none"/>
+  <rect x="0" y="12" width="38" height="12" fill="#e1251b"/>
+  <text x="50" y="50" fill="#231f20" font-family="Franklin Gothic Heavy, Franklin Gothic Demi, Franklin Gothic Medium, Arial Narrow, Arial, sans-serif" font-size="44" font-weight="900" letter-spacing="1">DLRGROUP</text>
+</svg>
